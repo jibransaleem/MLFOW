@@ -1,0 +1,65 @@
+preprocess.py - 2025-12-29 23:29:34,231 - 16 - INFO : data loading process is  starting
+preprocess.py - 2025-12-29 23:29:34,233 - 26 - INFO : data load failed
+preprocess.py - 2025-12-29 23:29:34,234 - 27 - ERROR : [Errno 2] No such file or directory: 'C:\\Users\\Z.S computers\\Desktop\\ab\\Multi_flow\\source\\data\\exp.csv'
+preprocess.py - 2025-12-29 23:29:34,234 - 62 - ERROR : can not file the folder with given path [Errno 2] No such file or directory: 'C:\\Users\\Z.S computers\\Desktop\\ab\\Multi_flow\\source\\data\\exp.csv'
+preprocess.py - 2025-12-29 23:32:32,557 - 16 - INFO : data loading process is  starting
+preprocess.py - 2025-12-29 23:32:32,560 - 26 - INFO : data load failed
+preprocess.py - 2025-12-29 23:32:32,561 - 27 - ERROR : [Errno 2] No such file or directory: 'C:\\Users\\Z.S computers\\Desktop\\ab\\Multi_flow\\source\\data\\exp.csv'
+preprocess.py - 2025-12-29 23:32:32,561 - 61 - ERROR : can not file the folder with given path [Errno 2] No such file or directory: 'C:\\Users\\Z.S computers\\Desktop\\ab\\Multi_flow\\source\\data\\exp.csv'
+preprocess.py - 2025-12-29 23:33:21,440 - 16 - INFO : data loading process is  starting
+preprocess.py - 2025-12-29 23:33:21,442 - 26 - INFO : data load failed
+preprocess.py - 2025-12-29 23:33:21,443 - 27 - ERROR : [Errno 2] No such file or directory: 'C:\\Users\\Z.S computers\\Desktop\\ab\\Multi_flow\\source\\data\\exp.csv'
+preprocess.py - 2025-12-29 23:33:41,078 - 16 - INFO : data loading process is  starting
+preprocess.py - 2025-12-29 23:33:41,080 - 26 - INFO : data load failed
+preprocess.py - 2025-12-29 23:33:41,081 - 27 - ERROR : [Errno 2] No such file or directory: 'C:\\Users\\Z.S computers\\Desktop\\ab\\Multi_flow\\source\\data\\exp.csv'
+preprocess.py - 2025-12-29 23:37:06,183 - 13 - INFO : data loading process is  starting
+preprocess.py - 2025-12-29 23:37:06,204 - 17 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-29 23:37:31,223 - 13 - INFO : data loading process is  starting
+preprocess.py - 2025-12-29 23:37:31,228 - 17 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-29 23:37:31,228 - 34 - INFO : data loaded to preprocess sucessfully
+preprocess.py - 2025-12-29 23:37:31,237 - 39 - INFO : data is sucessfulyy spilited into train test into ratio =0.20
+preprocess.py - 2025-12-29 23:37:31,238 - 41 - INFO : Scaling object loaded
+preprocess.py - 2025-12-29 23:37:31,244 - 44 - INFO : scaled x_Train
+preprocess.py - 2025-12-29 23:37:31,246 - 46 - INFO : Scaled x_Test
+preprocess.py - 2025-12-29 23:37:31,262 - 54 - INFO : all data saved to folde sucessfully
+preprocess.py - 2025-12-30 00:00:51,416 - 24 - INFO : data loading process is  starting
+preprocess.py - 2025-12-30 00:00:51,420 - 28 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-30 00:00:51,420 - 45 - INFO : data loaded to preprocess sucessfully
+preprocess.py - 2025-12-30 00:00:51,427 - 50 - INFO : data is sucessfulyy spilited into train test into ratio =0.20
+preprocess.py - 2025-12-30 00:00:51,427 - 52 - INFO : Scaling object loaded
+preprocess.py - 2025-12-30 00:00:51,436 - 55 - INFO : scaled x_Train
+preprocess.py - 2025-12-30 00:00:51,439 - 57 - INFO : Scaled x_Test
+preprocess.py - 2025-12-30 00:00:51,454 - 65 - INFO : all data saved to folde sucessfully
+preprocess.py - 2025-12-30 00:02:52,494 - 24 - INFO : data loading process is  starting
+preprocess.py - 2025-12-30 00:02:52,498 - 28 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-30 00:02:52,499 - 45 - INFO : data loaded to preprocess sucessfully
+preprocess.py - 2025-12-30 00:02:52,505 - 50 - INFO : data is sucessfulyy spilited into train test into ratio =0.20
+preprocess.py - 2025-12-30 00:02:52,505 - 52 - INFO : Scaling object loaded
+preprocess.py - 2025-12-30 00:02:52,512 - 55 - INFO : scaled x_Train
+preprocess.py - 2025-12-30 00:02:52,514 - 57 - INFO : Scaled x_Test
+preprocess.py - 2025-12-30 00:02:52,530 - 65 - INFO : all data saved to folde sucessfully
+preprocess.py - 2025-12-30 00:04:30,589 - 24 - INFO : data loading process is  starting
+preprocess.py - 2025-12-30 00:04:30,593 - 28 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-30 00:04:30,593 - 45 - INFO : data loaded to preprocess sucessfully
+preprocess.py - 2025-12-30 00:04:30,597 - 50 - INFO : data is sucessfulyy spilited into train test into ratio =0.20
+preprocess.py - 2025-12-30 00:04:30,598 - 52 - INFO : Scaling object loaded
+preprocess.py - 2025-12-30 00:04:30,605 - 55 - INFO : scaled x_Train
+preprocess.py - 2025-12-30 00:04:30,607 - 57 - INFO : Scaled x_Test
+preprocess.py - 2025-12-30 00:04:30,634 - 65 - INFO : all data saved to folde sucessfully
+preprocess.py - 2025-12-30 00:06:37,461 - 24 - INFO : data loading process is  starting
+preprocess.py - 2025-12-30 00:06:37,468 - 28 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-30 00:06:37,468 - 45 - INFO : data loaded to preprocess sucessfully
+preprocess.py - 2025-12-30 00:06:37,476 - 50 - INFO : data is sucessfulyy spilited into train test into ratio =0.20
+preprocess.py - 2025-12-30 00:06:37,477 - 52 - INFO : Scaling object loaded
+preprocess.py - 2025-12-30 00:06:37,487 - 55 - INFO : scaled x_Train
+preprocess.py - 2025-12-30 00:06:37,493 - 57 - INFO : Scaled x_Test
+preprocess.py - 2025-12-30 00:06:37,510 - 65 - INFO : all data saved to folde sucessfully
+preprocess.py - 2025-12-30 01:32:32,553 - 19 - INFO : data loading process is starting
+preprocess.py - 2025-12-30 01:32:32,600 - 23 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-30 01:32:32,601 - 41 - INFO : data loaded to preprocess sucessfully
+preprocess.py - 2025-12-30 01:32:32,634 - 46 - INFO : data is sucessfully splited into train test into ratio =0.20
+preprocess.py - 2025-12-30 01:32:32,635 - 48 - INFO : Scaling object loaded
+preprocess.py - 2025-12-30 01:32:32,650 - 51 - INFO : scaled x_Train
+preprocess.py - 2025-12-30 01:32:32,663 - 53 - INFO : Scaled x_Test
+preprocess.py - 2025-12-30 01:32:32,702 - 61 - INFO : all data saved to folder sucessfully
+preprocess.py - 2025-12-30 01:32:32,839 - 96 - INFO : All artifacts logged successfully

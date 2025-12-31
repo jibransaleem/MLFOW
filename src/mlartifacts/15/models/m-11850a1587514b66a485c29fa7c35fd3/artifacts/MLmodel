@@ -1,0 +1,27 @@
+artifact_path: mlflow-artifacts:/15/models/m-11850a1587514b66a485c29fa7c35fd3/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.5
+    streamable: false
+is_signature_from_type_hint: false
+mlflow_version: 3.8.0
+model_id: m-11850a1587514b66a485c29fa7c35fd3
+model_size_bytes: 3492
+model_uuid: m-11850a1587514b66a485c29fa7c35fd3
+prompts: null
+run_id: bc46e4bb4fd14f56ae9f37afc8ef7193
+signature:
+  inputs: '[{"type": "long", "name": "x1", "required": true}, {"type": "long", "name":
+    "x2", "required": true}]'
+  outputs: null
+  params: '[{"name": "return_probab", "default": true, "shape": null, "type": "boolean"},
+    {"name": "threshold", "default": 0.5, "shape": null, "type": "double"}]'
+type_hint_from_example: false
+utc_time_created: '2025-12-26 17:05:27.364607'

@@ -1,0 +1,14 @@
+name: two_step_pipeline
+
+
+entry_points:
+  preprocess:
+    command: "python source/preprocess.py"
+  
+  train:
+    parameters:
+      run_id: string
+    command: "python source/model_train.py --run_id {run_id}"
+  
+  main:
+    command: "python source/main.py"

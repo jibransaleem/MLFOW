@@ -1,0 +1,19 @@
+artifact_path: file:C:/Users/Z.S computers/Desktop/ab/Multi_flow/mlruns/4/models/m-c7956f76abff4c3595261c85459599e4/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.5
+    streamable: false
+mlflow_version: 3.8.0
+model_id: m-c7956f76abff4c3595261c85459599e4
+model_size_bytes: 11365
+model_uuid: m-c7956f76abff4c3595261c85459599e4
+prompts: null
+run_id: 3f3ee912cdc6420f85b5e603b5490a50
+utc_time_created: '2025-12-29 21:17:31.774657'

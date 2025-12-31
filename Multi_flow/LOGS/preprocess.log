@@ -1,0 +1,39 @@
+preprocess.py - 2025-12-29 22:51:15,740 - 25 - ERROR : some error occured [Errno 13] Permission denied: 'C:\\Users\\Z.S computers\\Desktop\\ab\\Multi_flow\\source\\data'
+preprocess.py - 2025-12-29 22:52:37,584 - 17 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-29 22:52:50,482 - 17 - INFO : data loaded sucessfully
+preprocess.py - 2025-12-30 02:03:37,974 - 18 - INFO : Data loading process is starting
+preprocess.py - 2025-12-30 02:03:38,171 - 22 - INFO : Data loaded successfully
+preprocess.py - 2025-12-30 02:03:38,172 - 30 - INFO : Data loaded to preprocess successfully
+preprocess.py - 2025-12-30 02:03:38,194 - 39 - INFO : Data split into train/test with ratio=0.2
+preprocess.py - 2025-12-30 02:03:38,229 - 59 - INFO : All preprocessing artifacts saved successfully
+preprocess.py - 2025-12-30 02:03:38,370 - 72 - INFO : All artifacts logged to MLflow
+preprocess.py - 2025-12-30 02:05:55,396 - 18 - INFO : Data loading process is starting
+preprocess.py - 2025-12-30 02:05:55,402 - 22 - INFO : Data loaded successfully
+preprocess.py - 2025-12-30 02:05:55,403 - 30 - INFO : Data loaded to preprocess successfully
+preprocess.py - 2025-12-30 02:05:55,406 - 39 - INFO : Data split into train/test with ratio=0.2
+preprocess.py - 2025-12-30 02:05:55,428 - 59 - INFO : All preprocessing artifacts saved successfully
+preprocess.py - 2025-12-30 02:05:55,463 - 72 - INFO : All artifacts logged to MLflow
+preprocess.py - 2025-12-30 02:17:08,114 - 20 - INFO : Data loading process is starting
+preprocess.py - 2025-12-30 02:17:08,693 - 24 - INFO : Data loaded successfully
+preprocess.py - 2025-12-30 02:17:08,698 - 32 - INFO : Data loaded to preprocess successfully
+preprocess.py - 2025-12-30 02:17:09,626 - 41 - INFO : Data split into train/test with ratio=0.2
+preprocess.py - 2025-12-30 02:17:10,293 - 61 - INFO : All preprocessing artifacts saved successfully
+preprocess.py - 2025-12-30 02:17:11,143 - 74 - INFO : All artifacts logged to MLflow
+preprocess.py - 2025-12-30 02:19:44,057 - 20 - INFO : Data loading process is starting
+preprocess.py - 2025-12-30 02:19:44,062 - 24 - INFO : Data loaded successfully
+preprocess.py - 2025-12-30 02:19:44,062 - 32 - INFO : Data loaded to preprocess successfully
+preprocess.py - 2025-12-30 02:19:44,071 - 41 - INFO : Data split into train/test with ratio=0.2
+preprocess.py - 2025-12-30 02:19:44,094 - 61 - INFO : All preprocessing artifacts saved successfully
+preprocess.py - 2025-12-30 02:19:44,343 - 74 - INFO : All artifacts logged to MLflow
+preprocess.py - 2025-12-30 02:30:30,405 - 21 - INFO : Data loading process is starting
+preprocess.py - 2025-12-30 02:30:30,441 - 25 - INFO : Data loaded successfully
+preprocess.py - 2025-12-30 02:30:30,442 - 33 - INFO : Data loaded to preprocess successfully
+preprocess.py - 2025-12-30 02:30:30,473 - 42 - INFO : Data split into train/test with ratio=0.2
+preprocess.py - 2025-12-30 02:30:30,501 - 62 - INFO : All preprocessing artifacts saved successfully
+preprocess.py - 2025-12-30 02:30:30,537 - 75 - INFO : All artifacts logged to MLflow
+preprocess.py - 2025-12-30 02:32:12,488 - 21 - INFO : Data loading process is starting
+preprocess.py - 2025-12-30 02:32:12,493 - 25 - INFO : Data loaded successfully
+preprocess.py - 2025-12-30 02:32:12,493 - 33 - INFO : Data loaded to preprocess successfully
+preprocess.py - 2025-12-30 02:32:12,498 - 42 - INFO : Data split into train/test with ratio=0.2
+preprocess.py - 2025-12-30 02:32:12,521 - 62 - INFO : All preprocessing artifacts saved successfully
+preprocess.py - 2025-12-30 02:32:14,543 - 75 - INFO : All artifacts logged to MLflow

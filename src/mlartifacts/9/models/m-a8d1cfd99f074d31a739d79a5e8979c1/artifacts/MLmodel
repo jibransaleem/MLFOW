@@ -1,0 +1,27 @@
+artifact_path: mlflow-artifacts:/9/models/m-a8d1cfd99f074d31a739d79a5e8979c1/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.5
+    streamable: false
+is_signature_from_type_hint: false
+mlflow_version: 3.8.0
+model_id: m-a8d1cfd99f074d31a739d79a5e8979c1
+model_size_bytes: 4056
+model_uuid: m-a8d1cfd99f074d31a739d79a5e8979c1
+prompts: null
+run_id: febe5467e080437a979ca67e69f39709
+signature:
+  inputs: '[{"type": "long", "name": "income", "required": true}, {"type": "long",
+    "name": "debt", "required": true}]'
+  outputs: null
+  params: '[{"name": "threshold", "default": 0.5, "shape": null, "type": "double"},
+    {"name": "return_probab", "default": false, "shape": null, "type": "boolean"}]'
+type_hint_from_example: false
+utc_time_created: '2025-12-25 08:05:08.474413'

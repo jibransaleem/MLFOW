@@ -1,0 +1,23 @@
+artifact_path: mlflow-artifacts:/0/models/m-927483078ef54c66b483ae43161c95e6/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.5
+    streamable: false
+mlflow_version: 3.8.0
+model_id: m-927483078ef54c66b483ae43161c95e6
+model_size_bytes: 3484
+model_uuid: m-927483078ef54c66b483ae43161c95e6
+prompts: null
+run_id: 530dae70e7694a01b4f98e61dd7963e6
+saved_input_example_info:
+  artifact_path: input_example.json
+  serving_input_path: serving_input_example.json
+  type: json_object
+utc_time_created: '2025-12-24 19:42:27.522931'
